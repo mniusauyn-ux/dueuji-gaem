@@ -1,0 +1,6 @@
+{
+  "name": "햇살 텃밭 두더지 잡기",
+  "description": "30초 동안 0.8초마다 튀어나오는 두더지를 잡아 최고점수와 Top 3 랭킹에 도전하는 햇살 가득한 텃밭 아케이드 게임입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
